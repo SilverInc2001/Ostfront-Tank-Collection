@@ -39,6 +39,7 @@ You can join using this link: https://discord.gg/5pbnFKeE6
 | SPA-Viberti AS.42 (Breda 20-65)      | Car              | Italy                                    |
 | SPA-Viberti AS.42 (Solothurn)        | Car              | Italy                                    |
 | 10 cm M14 FH                         | Field Gun        | Czechia, Germany, Hungary, Italy, Poland |
+| 10.5cm sK 18                         | Field Gun        | Germany                                  |
 | 105 mm Armata wz. 29                 | Field Gun        | Finland, Germany, Poland                 |
 | 25mm Hotchkiss anti-tank gun         | Field Gun        | Finland, France, Germany, Italy, UK      |
 | 3.7 cm Pak 36                        | Field Gun        | Finland, Germany, Hungary, Italy         |
@@ -54,6 +55,7 @@ You can join using this link: https://discord.gg/5pbnFKeE6
 | Bofors 8cm Model 1929                | Field Gun        | Hungary                                  |
 | 44M Tas                              | Heavy            | Hungary                                  |
 | A33 Excelsior                        | Heavy            | UK                                       |
+| A39 Tortoise                         | Heavy            | UK                                       |
 | ARL 44                               | Heavy            | France                                   |
 | ARL-44 (ACL-1)                       | Heavy            | France                                   |
 | Black Prince                         | Heavy            | UK                                       |
@@ -112,6 +114,7 @@ You can join using this link: https://discord.gg/5pbnFKeE6
 | St Chamond                           | Heavy            | France                                   |
 | SU-100Y                              | Heavy            | SU                                       |
 | T26E1-1 Super Pershing               | Heavy            | USA                                      |
+| T26E5                                | Heavy            | USA                                      |
 | T29                                  | Heavy            | USA                                      |
 | T30                                  | Heavy            | USA                                      |
 | T34                                  | Heavy            | USA                                      |
