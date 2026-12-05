@@ -34,6 +34,8 @@ You can join using this link: https://discord.gg/5pbnFKeE6
 | BA-6                                 | Armoured Car     | Finland, SU                              |
 | Daimler Mk.I                         | Armoured Car     | Poland, UK                               |
 | Daimler Mk.II                        | Armoured Car     | Poland, UK                               |
+| Landsverk L-182                      | Armoured Car     | Finland, Sweden                          |
+| Wz.29 Ursus                          | Armoured Car     | Poland                                   |
 | M5 High-Speed Tractor                | Armoured Carrier | USA, SU                                  |
 | Citroën 7 Traction Avant             | Car              | France, Germany, UK                      |
 | SPA-Viberti AS.42 (Breda 20-65)      | Car              | Italy                                    |
@@ -106,6 +108,7 @@ You can join using this link: https://discord.gg/5pbnFKeE6
 | Pz.Kpfw. KW II 754(r)                | Heavy            | Germany                                  |
 | Pz.Kpfw. Tiger Ausf. B               | Heavy            | Germany                                  |
 | Pz.Kpfw. Tiger Ausf. B (P)           | Heavy            | Germany                                  |
+| Pz.Kpfw. VII Löwe                    | Heavy            | Germany                                  |
 | Sd.Kfz. 166 Brummbär                 | Heavy            | Germany                                  |
 | Sd.Kfz. 184 Ferdinand                | Heavy            | Germany                                  |
 | Sd.Kfz. E-75 Ausf. A                 | Heavy            | Germany                                  |
@@ -316,3 +319,4 @@ You can join using this link: https://discord.gg/5pbnFKeE6
 | Carro Armato L3/35                   | Tankette         | France, Germany, Italy, Poland           |
 | UE Chenillette                       | Tankette         | France, Germany, Italy, Poland           |
 | Universal Carrier Mk II              | Tankette         | Currently only UK                        |
+| Praga RV                             | Truck            | Czechia, Germany, Poland, Sweden         |
