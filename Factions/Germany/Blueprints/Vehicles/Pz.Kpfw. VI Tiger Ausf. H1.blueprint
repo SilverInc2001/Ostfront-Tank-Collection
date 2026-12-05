@@ -2,13 +2,13 @@
   "v": "2.0",
   "header": {
     "v": "0.2",
-    "name": "Sd.Kfz.181 Tiger H1",
+    "name": "Pz.Kpfw. VI Tiger Ausf. H1",
     "gameVersion": "0.2.56.3",
     "mass": 50694,
     "creationDate": "1943.12.31",
     "class": "",
     "desc": "",
-    "cost": 61531
+    "cost": 60217
   },
   "blueprints": [
     {
@@ -1456,7 +1456,7 @@
       }
     },
     {
-      "id": 2,
+      "id": 0,
       "type": "paintJobRegister",
       "blueprint": {
         "v": "0.0",
@@ -2922,7 +2922,7 @@
         "rot": [
           359.7022,
           180.0,
-          -2.22641814E-14,
+          -2.30593319E-14,
           0.0
         ],
         "scale": [
@@ -268066,7 +268066,7 @@
       "meshData": {
         "v": "0.2",
         "name": "Tiger H1 Turret",
-        "smoothAngle": 25,
+        "smoothAngle": 50,
         "gridSize": 1,
         "format": "freeform",
         "mesh": {
@@ -324833,7 +324833,7 @@
                 80
               ],
               "tm": 131586,
-              "te": 20439942496992
+              "te": 20439942496993
             },
             {
               "v": [

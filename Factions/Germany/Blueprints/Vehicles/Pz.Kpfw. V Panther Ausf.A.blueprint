@@ -2,13 +2,13 @@
   "v": "2.0",
   "header": {
     "v": "0.2",
-    "name": "Pz.Kpfw Panther Ausf.A",
+    "name": "Pz.Kpfw. V Panther Ausf.A",
     "gameVersion": "0.2.56.3",
-    "mass": 32899,
+    "mass": 33266,
     "creationDate": "1943.12.31",
     "class": "",
     "desc": "",
-    "cost": 48500
+    "cost": 48667
   },
   "blueprints": [
     {
@@ -16,15 +16,15 @@
       "type": "paintJob",
       "blueprint": {
         "v": "2.2",
-        "name": "Primary",
+        "name": "Primary 2",
         "description": "",
         "colourMapUrl": "821c5c82-a326-46ca-bfd0-bd2a75830ed7",
         "scale": 0.5,
         "roughness": 0.5,
         "metallic": 0.0,
-        "r": 0.234400064,
-        "g": 0.25,
-        "b": 0.0550000221,
+        "r": 0.62,
+        "g": 0.481120229,
+        "b": 0.124000028,
         "saturation": 0.5,
         "condition": 0.5,
         "grime": 0.5
@@ -331,7 +331,7 @@
         "description": "",
         "separation": 1634,
         "length": 6316,
-        "brake": 263475,
+        "brake": 266130,
         "autoBrake": true,
         "rollersEnabled": false,
         "matchChassis": false,
@@ -1260,6 +1260,29 @@
       }
     },
     {
+      "id": 71,
+      "type": "decalTransform",
+      "blueprint": {
+        "v": "0.0",
+        "name": null,
+        "description": null,
+        "x": 259,
+        "y": 259,
+        "z": 50,
+        "flags": 0
+      }
+    },
+    {
+      "id": 72,
+      "type": "decal",
+      "blueprint": {
+        "v": "0.3",
+        "name": null,
+        "description": null,
+        "imageURL": "cec1dea9-6f23-4b70-a4ef-30d95a7b62c1"
+      }
+    },
+    {
       "id": 73,
       "type": "decalTransform",
       "blueprint": {
@@ -1279,7 +1302,57 @@
         "v": "0.3",
         "name": null,
         "description": null,
-        "imageURL": "Sprocket/Decals/Hungary Tank Marking.png"
+        "imageURL": "cec1dea9-6f23-4b70-a4ef-30d95a7b62c1"
+      }
+    },
+    {
+      "id": 75,
+      "type": "spareBeltSegmentArray",
+      "blueprint": {
+        "v": "0.0",
+        "name": null,
+        "description": null,
+        "count": 5
+      }
+    },
+    {
+      "id": 76,
+      "type": "spareBeltSegmentArray",
+      "blueprint": {
+        "v": "0.0",
+        "name": null,
+        "description": null,
+        "count": 5
+      }
+    },
+    {
+      "id": 77,
+      "type": "spareBeltSegmentArray",
+      "blueprint": {
+        "v": "0.0",
+        "name": null,
+        "description": null,
+        "count": 5
+      }
+    },
+    {
+      "id": 79,
+      "type": "spareBeltSegmentArray",
+      "blueprint": {
+        "v": "0.0",
+        "name": null,
+        "description": null,
+        "count": 5
+      }
+    },
+    {
+      "id": 80,
+      "type": "spareBeltSegmentArray",
+      "blueprint": {
+        "v": "0.0",
+        "name": null,
+        "description": null,
+        "count": 5
       }
     },
     {
@@ -1343,53 +1416,7 @@
       }
     },
     {
-      "id": 94,
-      "type": "decalTransform",
-      "blueprint": {
-        "v": "0.0",
-        "name": null,
-        "description": null,
-        "x": 592,
-        "y": 592,
-        "z": 50,
-        "flags": 0
-      }
-    },
-    {
-      "id": 95,
-      "type": "decal",
-      "blueprint": {
-        "v": "0.3",
-        "name": null,
-        "description": null,
-        "imageURL": "eb977334-4e6b-4686-a92b-8890ded3e4b7"
-      }
-    },
-    {
-      "id": 96,
-      "type": "decalTransform",
-      "blueprint": {
-        "v": "0.0",
-        "name": null,
-        "description": null,
-        "x": 700,
-        "y": 700,
-        "z": 59,
-        "flags": 0
-      }
-    },
-    {
-      "id": 97,
-      "type": "decal",
-      "blueprint": {
-        "v": "0.3",
-        "name": null,
-        "description": null,
-        "imageURL": "eb977334-4e6b-4686-a92b-8890ded3e4b7"
-      }
-    },
-    {
-      "id": 0,
+      "id": 6,
       "type": "paintJobRegister",
       "blueprint": {
         "v": "0.0",
@@ -1649,8 +1676,8 @@
             0.0,
             0.0,
             -2.23517418E-08,
-            0.309000015,
-            2.59701538,
+            0.309021,
+            2.59700012,
             -0.424556166,
             0.147702381,
             0.06942011,
@@ -1661,8 +1688,8 @@
             0.0,
             0.0,
             2.23517418E-08,
-            0.309000015,
-            2.59701538
+            0.309021,
+            2.59700012
           ],
           "portDirections": [
             0.0,
@@ -2436,7 +2463,7 @@
         "pos": [
           -0.00180318952,
           0.00250396132,
-          3.24258041
+          3.242733
         ],
         "rot": [
           0.0,
@@ -2523,7 +2550,7 @@
           0.135254353
         ],
         "rot": [
-          -0.000328886381,
+          -0.0003288864,
           183.000061,
           -1.308501E-05,
           0.0
@@ -2575,7 +2602,7 @@
       "transform": {
         "mirrorVuid": -1,
         "pos": [
-          -0.293771863,
+          -0.293771744,
           -0.802490234,
           0.0590515137
         ],
@@ -2604,7 +2631,7 @@
       "transform": {
         "mirrorVuid": -1,
         "pos": [
-          0.57490623,
+          0.574906349,
           -0.809082031,
           0.115386963
         ],
@@ -2633,7 +2660,7 @@
       "transform": {
         "mirrorVuid": -1,
         "pos": [
-          -0.417633832,
+          -0.417634,
           -0.4124756,
           -0.434143066
         ],
@@ -2709,62 +2736,144 @@
       "blueprintID": 19
     },
     {
-      "guid": "e59ff736-a6ea-4a1a-a4c5-6437ed15b872",
-      "vuid": 405,
+      "guid": "3c589b94-9a52-43a6-9efa-8994fa4c2c3b",
+      "vuid": 416,
       "pvuid": 292,
-      "flags": 7,
-      "decalScaler": 406,
-      "projectedDecal": 407,
+      "flags": 2,
+      "trackBeltSegmentArray": 417,
       "transform": {
-        "mirrorVuid": 411,
+        "mirrorVuid": -1,
         "pos": [
-          -0.933995068,
-          0.38182196,
-          0.554626465
+          0.969454765,
+          0.374564737,
+          -0.17086792
         ],
         "rot": [
-          25.01325,
-          94.9998856,
-          -5.65281834E-06,
+          64.9865341,
+          85.00012,
+          5.24987372E-05,
           0.0
         ],
         "scale": [
-          0.592,
-          0.592,
-          0.05
+          1.0,
+          1.0,
+          1.0
         ]
       },
-      "decalProjectionBlueprintVuid": 94,
-      "decalBlueprintVuid": 95
+      "blueprintID": 75,
+      "beltBlueprintID": 21
     },
     {
-      "guid": "e59ff736-a6ea-4a1a-a4c5-6437ed15b872",
-      "vuid": 411,
+      "guid": "3c589b94-9a52-43a6-9efa-8994fa4c2c3b",
+      "vuid": 418,
       "pvuid": 292,
-      "flags": 6,
-      "decalScaler": 412,
-      "projectedDecal": 413,
+      "flags": 2,
+      "trackBeltSegmentArray": 419,
       "transform": {
-        "mirrorVuid": 405,
+        "mirrorVuid": -1,
         "pos": [
-          0.933995068,
-          0.38182196,
-          0.554626465
+          0.9106225,
+          0.3731006,
+          0.509460449
         ],
         "rot": [
-          25.0132542,
-          265.000122,
-          5.65281925E-06,
+          64.98664,
+          85.00011,
+          -1.61535263E-05,
           0.0
         ],
         "scale": [
-          0.592,
-          0.592,
-          0.05
+          1.0,
+          1.0,
+          1.0
         ]
       },
-      "decalProjectionBlueprintVuid": 94,
-      "decalBlueprintVuid": 95
+      "blueprintID": 76,
+      "beltBlueprintID": 21
+    },
+    {
+      "guid": "3c589b94-9a52-43a6-9efa-8994fa4c2c3b",
+      "vuid": 424,
+      "pvuid": 292,
+      "flags": 3,
+      "trackBeltSegmentArray": 425,
+      "transform": {
+        "mirrorVuid": -1,
+        "pos": [
+          -0.9617784,
+          0.390837044,
+          -0.169769287
+        ],
+        "rot": [
+          64.9866257,
+          274.999939,
+          -2.42302776E-05,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "blueprintID": 79,
+      "beltBlueprintID": 21
+    },
+    {
+      "guid": "3c589b94-9a52-43a6-9efa-8994fa4c2c3b",
+      "vuid": 426,
+      "pvuid": 292,
+      "flags": 3,
+      "trackBeltSegmentArray": 427,
+      "transform": {
+        "mirrorVuid": -1,
+        "pos": [
+          -0.8173439,
+          0.404261678,
+          -0.8061218
+        ],
+        "rot": [
+          64.38095,
+          235.171631,
+          1.97456611E-05,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "blueprintID": 80,
+      "beltBlueprintID": 21
+    },
+    {
+      "guid": "3c589b94-9a52-43a6-9efa-8994fa4c2c3b",
+      "vuid": 420,
+      "pvuid": 292,
+      "flags": 3,
+      "trackBeltSegmentArray": 421,
+      "transform": {
+        "mirrorVuid": -1,
+        "pos": [
+          -0.904420137,
+          0.388179868,
+          0.500091553
+        ],
+        "rot": [
+          64.98677,
+          274.999878,
+          -8.076803E-06,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "blueprintID": 77,
+      "beltBlueprintID": 21
     },
     {
       "guid": "1c90eddb-6a85-44fb-aecb-14fa57b71f9a",
@@ -2999,7 +3108,7 @@
         "mirrorVuid": 250,
         "pos": [
           -0.6057731,
-          0.467199922,
+          0.469564319,
           0.821411133
         ],
         "rot": [
@@ -3027,7 +3136,7 @@
         "mirrorVuid": 247,
         "pos": [
           0.6057731,
-          0.467199922,
+          0.469564319,
           0.821411133
         ],
         "rot": [
@@ -3054,7 +3163,7 @@
       "transform": {
         "mirrorVuid": 262,
         "pos": [
-          -0.473205447,
+          -0.473205566,
           -0.00201416016,
           1.850708
         ],
@@ -3083,7 +3192,7 @@
       "transform": {
         "mirrorVuid": 259,
         "pos": [
-          0.473205447,
+          0.473205566,
           -0.00201416016,
           1.850708
         ],
@@ -3516,6 +3625,64 @@
     },
     {
       "guid": "e59ff736-a6ea-4a1a-a4c5-6437ed15b872",
+      "vuid": 402,
+      "pvuid": 0,
+      "flags": 7,
+      "decalScaler": 403,
+      "projectedDecal": 404,
+      "transform": {
+        "mirrorVuid": 405,
+        "pos": [
+          -1.49028575,
+          1.070949,
+          2.01843262
+        ],
+        "rot": [
+          40.0430222,
+          90.03175,
+          -2.23045072E-06,
+          0.0
+        ],
+        "scale": [
+          0.259,
+          0.259,
+          0.05
+        ]
+      },
+      "decalProjectionBlueprintVuid": 71,
+      "decalBlueprintVuid": 72
+    },
+    {
+      "guid": "e59ff736-a6ea-4a1a-a4c5-6437ed15b872",
+      "vuid": 405,
+      "pvuid": 0,
+      "flags": 6,
+      "decalScaler": 406,
+      "projectedDecal": 407,
+      "transform": {
+        "mirrorVuid": 402,
+        "pos": [
+          1.49028575,
+          1.070949,
+          2.01843262
+        ],
+        "rot": [
+          40.0430222,
+          269.968262,
+          2.23045072E-06,
+          0.0
+        ],
+        "scale": [
+          0.259,
+          0.259,
+          0.05
+        ]
+      },
+      "decalProjectionBlueprintVuid": 71,
+      "decalBlueprintVuid": 72
+    },
+    {
+      "guid": "e59ff736-a6ea-4a1a-a4c5-6437ed15b872",
       "vuid": 408,
       "pvuid": 0,
       "flags": 2,
@@ -3725,8 +3892,8 @@
           0.680786133
         ],
         "rot": [
-          1.241532E-06,
-          -1.37704035E-06,
+          1.24153223E-06,
+          -1.37704023E-06,
           309.940552,
           0.0
         ],
@@ -3736,35 +3903,6 @@
           1.21792138
         ]
       }
-    },
-    {
-      "guid": "e59ff736-a6ea-4a1a-a4c5-6437ed15b872",
-      "vuid": 416,
-      "pvuid": 0,
-      "flags": 2,
-      "decalScaler": 417,
-      "projectedDecal": 418,
-      "transform": {
-        "mirrorVuid": -1,
-        "pos": [
-          8.506137E-05,
-          0.9216627,
-          2.50134277
-        ],
-        "rot": [
-          54.97719,
-          180.060928,
-          -8.716777E-09,
-          0.0
-        ],
-        "scale": [
-          0.700000048,
-          0.700000048,
-          0.0590000041
-        ]
-      },
-      "decalProjectionBlueprintVuid": 96,
-      "decalBlueprintVuid": 97
     }
   ],
   "meshes": [
