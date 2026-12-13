@@ -213,6 +213,8 @@ You can join using this link: https://discord.gg/5pbnFKeE6
 | Vickers Mk.E JW                      | Light            | Poland                                   |
 | 105 leFH18B2                         | Medium           | France, Germany                          |
 | 14TP                                 | Medium           | Poland                                   |
+| 25TP KSUST I                         | Medium           | Poland                                   |
+| 25TP KSUST II                        | Medium           | Poland                                   |
 | 40M Turán I                          | Medium           | Hungary                                  |
 | 43M Zrínyi I                         | Medium           | Hungary                                  |
 | 43M Zrínyi II                        | Medium           | Hungary                                  |
@@ -243,7 +245,9 @@ You can join using this link: https://discord.gg/5pbnFKeE6
 | Crusader A15                         | Medium           | France, Poland, UK                       |
 | Crusader AA Mk I                     | Medium           | UK                                       |
 | Crusader Mk.II                       | Medium           | France, Germany, Poland, UK              |
+| DS PZInż                             | Medium           | Poland                                   |
 | Flakpanzer IV Wirblewind             | Medium           | Germany                                  |
+| Grosstraktor                         | Medium           | Germany                                  |
 | Lago I M38-A                         | Medium           | Sweden                                   |
 | Lago I M40-B                         | Medium           | Sweden                                   |
 | Lago I M40-C                         | Medium           | Sweden                                   |
@@ -314,6 +318,8 @@ You can join using this link: https://discord.gg/5pbnFKeE6
 | T-34-76 M1942                        | Medium           | Finland, Germany, Poland, SU             |
 | T-34-85 M1944                        | Medium           | Czechia, Finland, Germany, Poland, SU    |
 | Type 1 Chi-He                        | Medium           | Japan                                    |
+| VK 30.02 (M) V1                      | Medium           | Germany                                  |
+| VK 30.02 (M) V2                      | Medium           | Germany                                  |
 | Karl-Gerät 040                       | SPM              | Germany                                  |
 | Carro Armato L3 CC                   | Tankette         | Germany, Italy                           |
 | Carro Armato L3/35                   | Tankette         | France, Germany, Italy, Poland           |
