@@ -1285,7 +1285,7 @@
       }
     },
     {
-      "id": 0,
+      "id": 6,
       "type": "paintJobRegister",
       "blueprint": {
         "v": "0.0",
@@ -2594,7 +2594,7 @@
         "rot": [
           25.1879425,
           264.692627,
-          9.434832E-07,
+          -9.434832E-07,
           0.0
         ],
         "scale": [
@@ -3383,6 +3383,60 @@
       },
       "decalProjectionBlueprintVuid": 69,
       "decalBlueprintVuid": 70
+    },
+    {
+      "guid": "45331d7f-0baf-46ac-b6dc-8169357dbd15",
+      "vuid": 230,
+      "pvuid": 0,
+      "flags": 7,
+      "hatch": 231,
+      "baseModel": 244,
+      "transform": {
+        "mirrorVuid": 245,
+        "pos": [
+          -0.535520434,
+          1.2120254,
+          1.23922729
+        ],
+        "rot": [
+          0.0,
+          74.99997,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          0.7897129,
+          0.5,
+          1.32193267
+        ]
+      }
+    },
+    {
+      "guid": "45331d7f-0baf-46ac-b6dc-8169357dbd15",
+      "vuid": 245,
+      "pvuid": 0,
+      "flags": 6,
+      "hatch": 246,
+      "baseModel": 256,
+      "transform": {
+        "mirrorVuid": 230,
+        "pos": [
+          0.535520434,
+          1.2120254,
+          1.23922729
+        ],
+        "rot": [
+          0.0,
+          285.000031,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          0.7897129,
+          0.5,
+          1.32193267
+        ]
+      }
     }
   ],
   "meshes": [
