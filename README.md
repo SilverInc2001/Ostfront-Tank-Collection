@@ -102,13 +102,15 @@ You can join using this link: https://discord.gg/dmAppeUuN
 | O-I                                  | Heavy            | Japan                                    |
 | O-Ro Kai                             | Heavy            | Japan                                    |
 | P.1000 Ratte                         | Heavy            | Germany                                  |
-| Panzer VIII Maus                     | Heavy            | Germany                                  |
 | Pawlack                              | Heavy            | USA                                      |
 | Pz.Kpfw. E-100                       | Heavy            | Germany                                  |
 | Pz.Kpfw. KW II 754(r)                | Heavy            | Germany                                  |
 | Pz.Kpfw. Tiger Ausf. B               | Heavy            | Germany                                  |
 | Pz.Kpfw. Tiger Ausf. B (P)           | Heavy            | Germany                                  |
+| Pz.Kpfw. VI Tiger Ausf. E            | Heavy            | Germany, Hungary                         |
+| Pz.Kpfw. VI Tiger Ausf. H1           | Heavy            | Germany                                  |
 | Pz.Kpfw. VII Löwe                    | Heavy            | Germany                                  |
+| Pz.Kpfw. VIII Maus                   | Heavy            | Germany                                  |
 | Sd.Kfz. 166 Brummbär                 | Heavy            | Germany                                  |
 | Sd.Kfz. 184 Ferdinand                | Heavy            | Germany                                  |
 | Sd.Kfz. E-75 Ausf. A                 | Heavy            | Germany                                  |
@@ -121,8 +123,6 @@ You can join using this link: https://discord.gg/dmAppeUuN
 | T29                                  | Heavy            | USA                                      |
 | T30                                  | Heavy            | USA                                      |
 | T34                                  | Heavy            | USA                                      |
-| Tiger 1E                             | Heavy            | Germany, Hungary                         |
-| Tiger H1                             | Heavy            | Germany                                  |
 | TOG 2                                | Heavy            | UK                                       |
 | Type 5 Chi-Ri                        | Heavy            | Japan                                    |
 | Type 5 Chi-Se                        | Heavy            | Japan                                    |
@@ -186,6 +186,19 @@ You can join using this link: https://discord.gg/dmAppeUuN
 | M8 Scott                             | Light            | France, USA                              |
 | M88 105mm HMC                        | Light            | USA                                      |
 | MTLS-1G14                            | Light            | USA                                      |
+| Pz.Kpfw. I Ausf. B                   | Light            | Germany, Hungary                         |
+| Pz.Kpfw. I Ausf. C                   | Light            | Germany                                  |
+| Pz.Kpfw. I Ausf. F                   | Light            | Germany                                  |
+| Pz.Kpfw. II Ausf. B                  | Light            | Germany                                  |
+| Pz.Kpfw. II Ausf. c                  | Light            | Germany                                  |
+| Pz.Kpfw. II Ausf. C                  | Light            | Germany                                  |
+| Pz.Kpfw. II Ausf. D                  | Light            | Germany                                  |
+| Pz.Kpfw. II Ausf. F                  | Light            | Germany                                  |
+| Pz.Kpfw. II Ausf. G                  | Light            | Germany                                  |
+| Pz.Kpfw. II Ausf. H                  | Light            | Germany                                  |
+| Pz.Kpfw. II Ausf. J                  | Light            | Germany                                  |
+| Pz.Kpfw. II Ausf. L                  | Light            | Germany                                  |
+| Pz.Kpfw. II Ausf. L (5cm)            | Light            | Germany                                  |
 | Pz.Wfg. 39                           | Light            | Czechia                                  |
 | R35                                  | Light            | France, Germany, Italy, Poland           |
 | R39                                  | Light            | France                                   |
@@ -292,10 +305,28 @@ You can join using this link: https://discord.gg/dmAppeUuN
 | M4A4 Sherman V DV (Up-Armoured)      | Medium           | Poland, UK                               |
 | M4A4 Sherman VC (Firefly)            | Medium           | Czechia, Poland, UK                      |
 | OT-34-85                             | Medium           | SU                                       |
-| Panzer III Ausf. E                   | Medium           | Germany                                  |
-| Panzer IV Ausf. J                    | Medium           | Finland, Germany                         |
-| Panzer V Panther Ausf. A             | Medium           | France, Germany, Hungary, SU             |
-| Pz.Kpfw. Panther II                  | Medium           | Germany                                  |
+| Pz.Kpfw. III (Fl)                    | Medium           | Germany                                  |
+| Pz.Kpfw. III Ausf. E                 | Medium           | Germany                                  |
+| Pz.Kpfw. III Ausf. F                 | Medium           | Germany                                  |
+| Pz.Kpfw. III Ausf. H                 | Medium           | Germany                                  |
+| Pz.Kpfw. III Ausf. J                 | Medium           | Germany, SU                              |
+| Pz.Kpfw. III Ausf. J1                | Medium           | Germany                                  |
+| Pz.Kpfw. III Ausf. K                 | Medium           | Germany                                  |
+| Pz.Kpfw. III Ausf. L                 | Medium           | Germany                                  |
+| Pz.Kpfw. III Ausf. M                 | Medium           | Germany, Hungary                         |
+| Pz.Kpfw. III Ausf. N                 | Medium           | Germany, Hungary, SU                     |
+| Pz.Kpfw. IV Ausf. A                  | Medium           | Germany                                  |
+| Pz.Kpfw. IV Ausf. B                  | Medium           | Germany                                  |
+| Pz.Kpfw. IV Ausf. C                  | Medium           | Germany                                  |
+| Pz.Kpfw. IV Ausf. D                  | Medium           | Germany                                  |
+| Pz.Kpfw. IV Ausf. E                  | Medium           | Germany                                  |
+| Pz.Kpfw. IV Ausf. F1                 | Medium           | Germany, Hungary, SU                     |
+| Pz.Kpfw. IV Ausf. F2                 | Medium           | Germany, Hungary, SU                     |
+| Pz.Kpfw. IV Ausf. G                  | Medium           | Germany, Hungary, Italy, SU              |
+| Pz.Kpfw. IV Ausf. H                  | Medium           | Germany, SU                              |
+| Pz.Kpfw. IV Ausf. J                  | Medium           | Finland, Germany                         |
+| Pz.Kpfw. V Panther Ausf. A           | Medium           | France, Germany, Hungary, SU             |
+| Pz.Kpfw. V Panther II                | Medium           | Germany                                  |
 | Sd.Kfz. 165 "Hummel"                 | Medium           | Germany                                  |
 | Sd.Kfz. E-25                         | Medium           | Germany                                  |
 | Škoda T 24                           | Medium           | Czechia                                  |
@@ -326,3 +357,4 @@ You can join using this link: https://discord.gg/dmAppeUuN
 | UE Chenillette                       | Tankette         | France, Germany, Italy, Poland           |
 | Universal Carrier Mk II              | Tankette         | Currently only UK                        |
 | Praga RV                             | Truck            | Czechia, Germany, Poland, Sweden         |
+
